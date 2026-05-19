@@ -1,0 +1,80 @@
+#  CRUD System Project
+
+A simple CRUD (Create, Read, Update, Delete) web application built using **HTML, CSS, Bootstrap, and Vanilla JavaScript**.  
+This project allows users to add, display, update, delete, and search products with data stored in **LocalStorage**.
+
+---
+
+##  Features
+
+-  Add new products
+-  Update existing products
+- ❌ Delete products
+- 🔍 Search products by name
+-  Save data using LocalStorage
+-  Responsive UI using Bootstrap
+-  Upload product image
+-  Simple and fast UI
+
+---
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript (Vanilla JS)
+- LocalStorage API
+
+
+
+## 📂 Project Structure
+project/
+│
+├── index.html
+├── css/
+│ ├── style.css
+│ ├── bootstrap.min.css
+│ └── all.min.css
+│
+├── js/
+│ └── script.js
+│
+└── img/
+
+
+---
+
+##  How It Works
+
+1. User enters product details (name, price, category, description, image)
+2. Data is validated using regex
+3. Product is saved in LocalStorage
+4. Products are displayed dynamically in a responsive grid
+5. User can edit or delete any product
+6. Search filters products in real time
+
+---
+
+
+
+##  Future Improvements
+
+- Add authentication system
+- Connect with real database (Firebase / MongoDB)
+- Add pagination
+- Improve UI animations
+- Add dark mode
+
+---
+
+##  Author
+
+- Developed Ahmed Hany
+- Frontend Developer
+
+---
+
+##  License
+
+This project is open-source and free to use.
